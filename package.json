@@ -7,13 +7,12 @@
     "start": "webpack-dev-server --mode development --progress --color"
   },
   "devDependencies": {
-    "pnp-webpack-plugin": "^1.5.0",
-    "ts-loader": "^6.0.1",
-    "tsc-watch": "^4.2.3",
-    "typescript": "^3.0.0",
-    "webpack": "^4.0.0",
-    "webpack-cli": "^3.0.0",
-    "webpack-dev-server": "^3.1.14"
+    "ts-loader": "^10.0.0",
+    "tsc-watch": "^7.2.1",
+    "typescript": "^7.1.2",
+    "webpack": "^5.114.2",
+    "webpack-cli": "^7.3.3",
+    "webpack-dev-server": "^6.4.1"
   },
   "installConfig": {
     "pnp": true

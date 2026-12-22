@@ -1,7 +1,5 @@
 "use strict";
 
-const PnpWebpackPlugin = require(`pnp-webpack-plugin`);
-
 module.exports = {
   devtool: "inline-source-map",
   entry: "./src/app.ts",
@@ -10,16 +8,11 @@ module.exports = {
     rules: [
       {
         test: /\.ts?$/,
-        loader: require.resolve("ts-loader"),
-        options: PnpWebpackPlugin.tsLoaderOptions()
+        loader: "ts-loader"
       }
     ]
   },
   resolve: {
-    extensions: [".ts", ".js"],
-    plugins: [PnpWebpackPlugin]
-  },
-  resolveLoader: {
-    plugins: [PnpWebpackPlugin.moduleLoader(module)]
+    extensions: [".ts", ".js"]
   }
 };
